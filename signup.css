@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Monteserrat;
+  }
+
+body {
+    background-color: rgb(32, 32, 35);
+     }
+
+.title{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+h3 {
+    line-height: 45px;
+    text-align: center;
+    }
+
+.signbox {
+        border-radius: 5px;
+        width: 220px;
+        height: 30px;
+        padding: 10px;
+        font-size: 15px;
+        margin-top: 0px;
+        align-items: left;
+        border: none;
+        border-width: 1px;
+        border-style: solid;
+}
+
+img {
+        display: block;
+        width: 80px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+.button {
+        display: block;
+        margin: 0 auto;
+        padding: 10px;
+        font-size: 15px;
+        border-radius: 10px;
+        border: none;
+        border-width: 1px;
+        border-style: solid;
+        color: white;
+        background-color: black;
+        transition: background-color 0.1s, color 0.1s;
+        }
+
+.button:hover{
+    background-color: white;
+    color: black;
+}
+
+main {
+    font-size: 20px;
+    line-height: 18px;
+    text-align: left;
+    padding: 10px;
+     }
+
+#idtype, .idtype {
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.namebox {
+        margin-left: 150px;
+        text-align: right;
+}
+
+
+.mainbox {
+        position: relative;
+        border: 3px, solid, rgb(255, 255, 255);
+        max-width: fit-content;
+        background-color: white;
+        margin-top: 50px;
+        margin-left:350px;
+        margin-bottom: auto;
+        padding: auto;
+        display: block;
+        height: 530px;
+        box-shadow: 5px 5px 15px gray;
+        border-radius: 20px;
+         }
+
+.newstaff {
+            clear:both;
+            margin-top: 50px;
+            margin-bottom: 8px;
+            text-align: center;
+            font-size: 1rem;
+            color: rgb(71, 73, 73);
+        }
+
+.small {
+        font-size: 5pxpx;
+        color: red;
+        display: inline-block;
+        text-align: center;
+}
+footer {
+            text-align: center;
+            color: rgb(71, 73, 73);
+            margin-bottom: 20px;
+
+    }

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G29 Auto Mobiles | Inventory Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Embedded icons using UTF-8 emojis */
+        .icon { font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+                <img src="logo.jpg" alt="g29" class="logo">
+                <p class="title">G29 Auto Mobiles</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active"><span class="icon">🏠</span> Dashboard</a></li>
+                    <li><a href="Inventory.html"><span class="icon">📋</span> Inventory</a></li>
+                    <li><a href="additem.html"><span class="icon">➕</span> Add Item</a></li>
+                    <li><a href="contact.html"><span class="icon">📞</span> Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>G29 Auto Mobiles Inventory Management System</h1>
+            <p>Track, manage, and optimize your Auto mobile inventory with our modern solution. Real-time insights, easy management, and powerful analytics.</p>
+            <a href="#features" class="btn btn-primary">
+                <span class="icon">🚀</span> Get Started
+            </a>
+        </div>
+    </section>
+    <!-- Main Content -->
+    <main>
+        <!-- Alert -->
+        <div class="alert alert-info">
+            <span class="icon">ℹ️</span>
+            <div>
+                <strong>Welcome to G29 Auto Mobiles!</strong> Your inventory is currently at 80% capacity.
+            </div>
+        </div>
+
+        <!-- Dashboard Stats -->
+        <div class="card">
+            <h2 style="margin-bottom: 2rem;">Dashboard Overview</h2>
+            <div class="grid-3">
+                <div class="stat-card">
+                    <span class="icon">📊</span>
+                    <h3>Total Items</h3>
+                    <span class="stat-number">2,899</span>
+                    <p>Across 9 Cars</p>
+                </div>
+                <div class="stat-card">
+                    <span class="icon">⚠️</span>
+                    <h3>Low Stock</h3>
+                    <span class="stat-number"></span>
+                    <p>Needs reordering</p>
+                </div>
+                <div class="stat-card">
+                    <span class="icon">💰</span>
+                    <h3>Total Value</h3>
+                    <p>Inventory worth</p>
+                    <span class="stat-number">GH&#162;12,129,596</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image Section  -->
+        <div class="card" id="features">
+                    <h2>Best Cars Sold</h2>
+            <div class="image-section">
+                <div class="image-container">
+                    <h3>Rolls Royce </h3>
+                    <div class="rollover-img">
+                        <img src="phantom 8_1.png" style="width: 200px; height: 200px" alt="Rolls Royce Phantom VIII">
+                    </div>
+                </div>
+                
+                <div class="image-container">
+                    <h3>Benz</h3>
+                    <a href="inventory.html" class="hyperlinked-img">
+                    <img src="car5.jpeg" class="car2" alt="Benz" style="width:200px; height: 200px;"> 
+                    </a>
+                </div>
+                
+                <div class="image-container">
+                    <div class="box-model-img">
+                        <img src="car13.jpeg" alt="Excalade" style="width: 200px; height:200px; border-radius: 5px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Table 1: Invisible Borders (Layout) -->
+        <div class="card">
+            <h2>System Features</h2>
+            <div class="table-container">
+                <table class="layout-table">
+                    <tr>
+                        <td class="feature">
+                            <span class="icon" style="font-size: 2rem;">📱</span>
+                            <h3>Mobile Friendly</h3>
+                            <p>Access your inventory from any device</p>
+                        </td>
+                        <td class="feature">
+                            <span class="icon" style="font-size: 2rem;">📊</span>
+                            <h3>Real-time Analytics</h3>
+                            <p>Get insights into your stock levels</p>
+                        </td>
+                        <td class="feature">
+                            <span class="icon" style="font-size: 2rem;">🔔</span>
+                            <h3>Stock Alerts</h3>
+                            <p>Never run out of essential items</p>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="card">
+            <h2>Quick Actions</h2>
+            <div class="quick-actions">
+                <a href="additem.html" class="action-btn">
+                 Add New Item
+                </a>
+                <a href="inventory.html" class="action-btn">
+                View Inventory
+                </a>
+                <a href="contact.html" class="action-btn">
+                 Contact Support
+                </a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Resources</h2>
+            <p>Check out these helpful resources:</p>
+            <ul style="margin: 16px 0 16px 32px;">
+                <li>
+                    <a href="https://www.cardekho.com" 
+                       class="absolute-link" target="_blank">
+                       Car Dekho: New Cars,Car Prices, Buy & sell Used Cars in India 
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.autocarindia.com" 
+                       class="absolute-link" target="_blank">
+                        Latest Car New & Reviews
+                    </a>
+                </li>
+            </ul>
+            <p style="margin-top: 16px;">
+                <a href="inventory.html" style="color: var(--primary); font-weight: 600;">
+                    <span class="icon">🔗</span> View our inventory (Relative Link)
+                </a>
+            </p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>G29 Auto Mobiles</h3>
+                <p>Professional inventory management solution for modern Auto Mobiles. Track, manage, and optimize your Auto Mobiles efficiently.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html"><span class="icon">🏠</span> Home</a></li>
+                    <li><a href="inventory.html"><span class="icon">📋</span> Inventory</a></li>
+                    <li><a href="additem.html"><span class="icon">➕</span> Add Item</a></li>
+                    <li><a href="contact.html"><span class="icon">📞</span> Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul class="footer-links">
+                    <li><span class="icon">📧</span> support@g29automobiles.com</li>
+                    <li><span class="icon">📱</span> +(233)53 927 173</li>
+                    <li><span class="icon">🏢</span> 200 Cotton St, East Legon, Accra</li>
+                </ul>
+            </div>
+        </div>
+        <div style="text-align: center"> 
+                <button class="signout-button"><a href="signin.html">Sign Out</a></button>
+            </div>
+        
+        <div style="text-align: center; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p>© 2026 G29 Auto Mobiles. All rights reserved. | INF-213D Project</p>
+        </div>
+
+    </footer>
+</body>
+</html>
+
+
+
+
+ 

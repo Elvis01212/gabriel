@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+    <div class="mainbox">
+    <header>
+            <img src="logo.jpg" alt="logo">
+            <p class="title">G29 Auto Mobiles Inventory Management</p>
+            <hr>
+            <h3>Sign Up</h3>
+    </header>        
+
+    <main>
+        <form action="">
+        <table >
+            <tr>
+                <td class="namebox">
+                <label for="FirstName">First Name:</label>&nbsp;&nbsp;&nbsp; <br>
+                </td>
+
+                <td>
+                <input type="text" class="signbox" required placeholder="First Name">
+                </td>
+            </tr>
+            <tr>
+
+                <td class="namebox">
+                <label for="MiddleName">Middle Name:</label>&nbsp;&nbsp;&nbsp;
+                </td>
+                <td>
+                <input type="text" class="signbox" required placeholder="Middle Name">
+                </td>
+            </tr>
+            <tr>
+                <td class="namebox">
+                    <label for="LastName">Last Name:</label>&nbsp;&nbsp;&nbsp;
+                </td>
+                <td>
+                    <input type="text" class="signbox" required placeholder="Last Name">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p class="namebox">Account Type: &nbsp;&nbsp;&nbsp;
+                </td>
+                <td class="idtype">
+                    <label>
+                        <input type="radio" name="accountType" id="idtype"> Adminstrator &nbsp;&nbsp;
+                    </label>
+                    <label>
+                        <input type="radio" name="accountType" id="idtype"> Store Manager &nbsp;&nbsp;
+                    </label>
+                    <br>
+                    <label>
+                        <input type="radio" name="accountType" id="idtype"> IT Adminstrator &nbsp;&nbsp;
+                    </label>
+
+                    <label>
+                        <input type="radio" name="accountType" > Employee
+                    </label>
+                </td>
+            </tr>
+            <tr>
+                <td class="namebox">
+                    <label for="password">Password:</label>&nbsp;&nbsp;&nbsp;
+                </td>
+                <td>
+                    <input type="password" class="signbox" placeholder="Enter your passweord" required >
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td style="font-size: 13px; color: gray;">Password must contain a mix of characters(#$$%%)/numbers(123)
+                <br> and UPPER/lower case alphabets</td>
+            </tr>
+            <tr>
+                <td class="namebox">
+                    <label for="confirmpassword">ConfirmPassword:</label>&nbsp;&nbsp;&nbsp; <br>
+                </td>
+                <td>
+                    <input type="password" class="signbox" placeholder="Confirm password" required>
+
+                </td>
+            </tr>
+        </table>
+
+            <br>
+            <button class="button"><a href="index.html">Sign Up</a></button>
+        </form>
+    </main>
+    </div>
+
+            <p class="newstaff">Already have an account? <a href="signin.html">Sign in</a></p>
+    
+
+    <footer>
+        <p>Copyright © 2026 Group29 Inventory Management</p>
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Monteserrat;
+  }
+
+body {
+    background-color: rgb(32, 32, 35);
+}
+
+.title{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.idtype {
+    margin-top: 20px;
+    font-size: 20px;
+    margin-bottom: 0px;
+    margin-bottom: 10px;
+}
+
+img {
+    display: block;
+    width: 80px;
+    height: auto;
+    margin: 5px auto 20px auto;
+}
+
+main {
+        font-size: 20px;
+        line-height: 18px;
+        text-align: center;
+     }
+
+.sign {
+    margin-top: 10px;
+    font-family: georgia;
+    text-align: center;
+    margin-left: auto;
+    margin-bottom: 10px;
+    font-size: 20px;
+    text-decoration: underline;
+   }
+
+.signbox {
+        font-family: georgia;
+        border-radius: 5px;
+        padding: 20px;
+        padding: 10px;
+        font-size: 16px;
+        margin-top: 10px;
+        border: none;
+        border-width: 1px;
+        border-style: solid;
+}
+
+.button {
+        font-family: georgia;
+        display: block;
+        margin: auto;
+        margin-top: 10px;
+        font-size: 20px;
+        padding: 10px;
+        color: white;
+        background-color: black;
+        border-radius: 5px;
+        border: none;
+        border-width: 1px;
+        border-style: solid;
+        transition: background-color 0.1s, color 0.1s;
+}
+.button:hover{
+    background-color: white;
+    color: black;
+}
+.button:active{
+    opacity: 0.5;
+}
+.mainbox {
+        position: relative;
+        top: 50px;
+        border: 3px, solid, rgb(255, 255, 255);
+        max-width: fit-content;
+        background-color: white;
+        margin: 40px 0px 0px 380px ;
+        padding: 20px;
+        display: block;
+        height: auto;
+        box-shadow: 5px 5px 15px gray;
+        border-radius: 20px;
+}
+label{
+    font-size: 18px;
+    font-family: georgia;
+}
+.newstaff {
+    clear:both;
+    margin-top: 100px;
+    margin-bottom: 8px;
+    text-align: center;
+    font-size: 16px;
+    color: rgb(71, 73, 73);
+
+}
+
+footer {
+        text-align: center;
+        color: rgb(71, 73, 73);
+}

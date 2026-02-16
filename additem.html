@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G29 Auto Mobiles | Add New Item</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="logo.jpg" alt="g29" class="logo">
+                <p class="title">G29 Auto Mobiles</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><span class="icon">🏠</span> Dashboard</a></li>
+                    <li><a href="Inventory.html"><span class="icon">📋</span> Inventory</a></li>
+                    <li><a href="additem.html" class="active"><span class="icon">➕</span> Add Item</a></li>
+                    <li><a href="contact.html"><span class="icon">📞</span> Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <div class="card">
+                <h1>Add New Inventory Item</h1>
+                <p style="color: var(--gray); margin-bottom: 2rem;">Fill in the details below to add a new item to your inventory.</p>
+
+                <!-- Required Form -->
+                <form action="#" method="get">
+                    <!-- Text Field 1 -->
+                    <div class="form-group">
+                        <label for="item-name">Item Name *</label>
+                        <input type="text" 
+                               id="item-name" 
+                               class="form-control" 
+                               placeholder="Enter item name"
+                               required>
+                    </div>
+
+                    <!-- Text Field 2 -->
+                    <div class="form-group">
+                        <label for="description">Description</label>
+                        <textarea id="description" 
+                                  class="form-control" 
+                                  rows="3"
+                                  placeholder="Enter item description"></textarea>
+                    </div>
+
+                    <div class="grid-2">
+                        <!-- Text Field 3 -->
+                        <div class="form-group">
+                            <label for="sku">SKU Number *</label>
+                            <input type="text" 
+                                   id="sku" 
+                                   class="form-control" 
+                                   placeholder="Stock Keeping Unit"
+                                   required>
+                        </div>
+
+                        <!-- Text Field 4 -->
+                        <div class="form-group">
+                            <label for="quantity">Quantity *</label>
+                            <input type="number" 
+                                   id="quantity" 
+                                   class="form-control" 
+                                   min="0"
+                                   required>
+                        </div>
+                    </div>
+
+                    <!-- Radio Buttons (2 required - providing 3) -->
+                    <div class="form-group">
+                        <label>Item Condition *</label>
+                        <div class="input-group">
+                            <label class="radio-group">
+                                <input type="radio" name="condition" value="new" checked required>
+                                New
+                            </label>
+                            <label class="radio-group">
+                                <input type="radio" name="condition" value="used" required>
+                                Used
+                            </label>
+                            <label class="radio-group">
+                                <input type="radio" name="condition" value="refurbished" required>
+                                Refurbished
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- More Radio Buttons -->
+                    <div class="form-group">
+                        <label>Storage Location *</label>
+                        <div class="input-group">
+                            <label class="radio-group">
+                                <input type="radio" name="location" value="warehouse" checked required>
+                                Main Warehouse
+                            </label>
+                            <label class="radio-group">
+                                <input type="radio" name="location" value="store" required>
+                                Retail Store
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Checkboxes (2 required - providing 4) -->
+                    <div class="form-group">
+                        <label>Categories (Select all that apply)</label>
+                        <div class="input-group">
+                            <label class="checkbox-group">
+                                <input type="checkbox" name="category" value="electronics">
+                                Electronics
+                            </label>
+                            <label class="checkbox-group">
+                                <input type="checkbox" name="category" value="furniture">
+                                Furniture
+                            </label>
+                            <label class="checkbox-group">
+                                <input type="checkbox" name="category" value="stationery">
+                                Stationery
+                            </label>
+                            <label class="checkbox-group">
+                                <input type="checkbox" name="category" value="other">
+                                Other
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- More Checkboxes -->
+                    <div class="form-group">
+                        <label>Additional Options</label>
+                        <div class="input-group">
+                            <label class="checkbox-group">
+                                <input type="checkbox" name="options" value="trackable">
+                                Track Serial Numbers
+                            </label>
+                            <label class="checkbox-group">
+                                <input type="checkbox" name="options" value="expirable">
+                                Has Expiry Date
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- More Text Fields -->
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label for="price">Price ($) *</label>
+                            <input type="number" 
+                                   id="price" 
+                                   class="form-control" 
+                                   step="0.01"
+                                   required>
+                        </div>
+                        <div class="form-group">
+                            <label for="supplier">Supplier</label>
+                            <input type="text" 
+                                   id="supplier" 
+                                   class="form-control" 
+                                   placeholder="Supplier name">
+                        </div>
+                    </div>
+
+                    <!-- Form Actions -->
+                    <div class="btn-group">
+                        <button type="submit" class="btn btn-primary">
+                            <span class="icon">💾</span> Save Item
+                        </button>
+                        <button type="reset" class="btn btn-secondary">
+                            <span class="icon">🔄</span> Reset Form
+                        </button>
+                        <a href="inventory.html" class="btn btn-secondary">
+                            <span class="icon">↩️</span> Cancel
+                        </a>
+                    </div>
+                    <br>
+                        <p>All fields marked with * are required. Ensure accurate data entry for proper inventory management.</p>
+                </form>
+
+                <!-- Help Section -->
+                <div class="alert alert-warning" style="margin-top: 48px;">
+                    <span class="icon">💡</span>
+                    <div>
+                        <strong>Form Submission Note:</strong> This is a static HTML form for demonstration purposes. 
+                        In a real application, this would connect to a database.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>G29 Auto Mobiles</h3>
+                <p>Add and manage your inventory items efficiently and efficiently.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html"><span class="icon">🏠</span> Return to Dashboard</a></li>
+                    <li><a href="inventory.html"><span class="icon">📋</span> View Inventory</a></li>
+                    <li><a href="contact.html"><span class="icon">📞</span> Get Help</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>External Resources</h3>
+                <ul class="footer-links">
+                    <li>
+                        <a href="https://www.w3schools.com/html/html_forms.asp" class="absolute-link" target="_blank">
+                            <span class="icon">📝</span> HTML Forms Tutorial
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input" class="absolute-link" target="_blank">
+                            <span class="icon">🎯</span> Input Elements Guide
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+            <div style="text-align: center"> 
+                <button class="signout-button"><a href="signin.html">Sign Out</a></button>
+            </div>
+        <div style="text-align: center; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p>© 2026 G29 Auto Mobiles | INF-213D Project</p>
+        </div>
+    </footer>
+</body>
+</html>

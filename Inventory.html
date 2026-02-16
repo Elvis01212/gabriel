@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G29 Auto Mobiles | Inventory List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="logo.jpg" alt="g29" class="logo">
+                <p class="title">G29 Auto Mobiles</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><span class="icon">🏠</span> Dashboard</a></li>
+                    <li><a href="Inventory.html" class="active"><span class="icon">📋</span> Inventory</a></li>
+                    <li><a href="additem.html"><span class="icon">➕</span> Add Item</a></li>
+                    <li><a href="contact.html"><span class="icon">📞</span> Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                <h1>Inventory Management</h1>
+                <a href="additem.html" class="btn btn-primary">
+                    <span class="icon">➕</span> Add New Item
+                </a>
+            </div>
+
+            <!-- Table 2: Visible Borders for Data -->
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Brand</th>
+                            <th>Model</th>
+                            <th>Make</th>
+                            <th>Year Of Production</th>
+                            <th>Quantity</th>
+                            <th>Price</th>
+                            <th>Status</th>
+                            <th>Last Updated</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="badge badge-primary">CID-001</span></td>
+                            <td><strong>Mercedes-Benz</strong></td>
+                            <td>AMD G63</td>
+                            <td>Mercedes-Benz Group</td>
+                            <td>2022</td>
+                            <td>5</td>
+                            <td>GH&#162; 2,292,521.00</td>
+                            <td><span class="status in-stock">In Stock</span></td>
+                            <td>2025/11/15</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge badge-primary">CID-002</span></td>
+                            <td><strong>Cardillac</strong></td>
+                            <td>Excalade</td>
+                            <td>General Motor</td>
+                            <td>2025</td>
+                            <td>9</td>
+                            <td>GH&#162; 960,830.00</td>
+                            <td><span class="status in-stock">In Stock</span></td>
+                            <td>2025/12/25</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge badge-primary">CID-003</span></td>
+                            <td><strong>Nissan</strong></td>
+                            <td>Nissan X-Trail</td>
+                            <td>Nissan</td>
+                            <td>2025</td>
+                            <td>10</td>
+                            <td>GH&#162; 530,000.00</td>
+                            <td><span class="status in-stock">In Stock</span></td>
+                            <td>2024/04/05</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge badge-primary">CID-004</span></td>
+                            <td><strong>Honda</strong></td>
+                            <td>Honda Accord</td>
+                            <td>Honda Motors</td>
+                            <td>2024</td>
+                            <td>3</td>
+                            <td>GH&#162; 480,000.00</td>
+                            <td><span class="status low-stock">low stock</span></td>
+                            <td>2025/01/15</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge badge-primary">CID-005</span></td>
+                            <td><strong>Rolls Royce</strong></td>
+                            <td>Rolls Royce Phantom VIII</td>
+                            <td>Rolls Royce Car Motors</td>
+                            <td>2025</td>
+                            <td>10</td>
+                            <td>GH&#162; 5,500,000.00</td>
+                            <td><span class="status in-stock">In Stock</span></td>
+                            <td>2025/03/05</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge badge-primary">CID-006</span></td>
+                            <td><strong>Toyota</strong></td>
+                            <td>Camry LE</td>
+                            <td>Toyota Motor Corporation</td>
+                            <td>2026</td>
+                             <td>7</td>
+                            <td>GH&#162; 428,500.00</td>
+                            <td><span class="status in-stock">In Stock</span></td>
+                            <td>2025/10/15</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge badge-primary">CID-007</span></td>
+                            <td><strong>Ford</strong></td>
+                            <td>GMC Hummer EV Pickup</td>
+                            <td>Ford Motor Company</td>
+                            <td>2025</td>
+                            <td>9</td>
+                            <td>GH&#162; 123,450.00</td>
+                            <td><span class="status low-stock">Low stock</span></td>
+                            <td>2025/08/30</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge badge-primary">CID-008</span></td>
+                            <td><strong>Ford</strong></td>
+                            <td>Ford Ranger Raptor 4WD Super Crew</td>
+                            <td>Ford Motor Company</td>
+                            <td>2025</td>
+                            <td>7</td>
+                            <td>GH&#162; 1,650,000.00</td>
+                            <td><span class="status in-stock">In Stock</span></td>
+                            <td>2024/07/30</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge badge-primary">CID-009</span></td>
+                            <td><strong>Toyota</strong></td>
+                            <td>Spider</td>
+                            <td>Toyota Motor Corporation</td>
+                            <td>2007</td>
+                            <td>6</td>
+                            <td>GH&#162; 164,295.00</td>
+                            <td><span class="status in-stock">In Stock</span></td>
+                            <td>2026/01/01</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Summary Section -->
+            <div style="margin-top: 48px; padding: 1.5rem; background: rgba(79, 70, 229, 0.05); border-radius: var(--radius);">
+                <h3>Inventory Summary</h3>
+                <div class="grid-3" style="margin-top: 1rem;">
+                    <div>
+                        <p><strong>Total Items:</strong> 6</p>
+                        <p><strong>Total Value:</strong> $432.94</p>
+                    </div>
+                    <div>
+                        <p><strong>In Stock:</strong> 3 items</p>
+                        <p><strong>Low Stock:</strong> 2 items</p>
+                    </div>
+                    <div>
+                        <p><strong>Out of Stock:</strong> 1 item</p>
+                        <p><strong>Categories:</strong> 3</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image Example with Relative Link -->
+            <div style="text-align: center; margin: 3rem 0; padding: 2rem; background: var(--light); border-radius: var(--radius);">
+                <h3>Need to add more items?</h3>
+                <a href="additem.html" style="display: inline-block; margin: 24px 0;">
+                    <!-- Hyperlinked Image -->
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%234f46e5'/%3E%3Ctext x='50' y='50' font-family='Arial' font-size='14' fill='white' text-anchor='middle' dy='.3em'%3EAdd%3C/text%3E%3C/svg%3E" 
+                         alt="Add Item" 
+                         style="width: 100px; height: 100px; border-radius: 50%; border: 3px solid var(--primary);">
+                </a>
+                <p>Click the image above or <a href="additem.html" style="color: var(--primary); font-weight: 600;">this link</a> to add new items to inventory.</p>
+                <p style="margin-top: 1rem;">
+                    <a href="index.html" style="color: var(--gray);">
+                        <span class="icon">↩️</span> Back to Dashboard
+                    </a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>G29 Auto Mobiles</h3>
+                <p>Professional Auto Mobile  management solution.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Navigation</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html"><span class="icon">🏠</span> Dashboard</a></li>
+                    <li><a href="inventory.html"><span class="icon">📋</span> Inventory</a></li>
+                    <li><a href="additem.html"><span class="icon">➕</span> Add Item</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>External Resources</h3>
+                <ul class="footer-links">
+                    <li>
+                        <a href="https://www.w3.org/TR/html52/" class="absolute-link" target="_blank">
+                            <span class="icon">🌐</span> HTML5 Specification
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.w3.org/Style/CSS/" class="absolute-link" target="_blank">
+                            <span class="icon">🎨</span> CSS Standards
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+            <div style="text-align: center"> 
+                <button class="signout-button"><a href="signin.html">Sign Out</a></button>
+            </div>
+        <div style="text-align: center; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p>© 2026 G29 Auto Mobiles | INF-213D Project - Inventory Management System</p>
+        </div>
+    </footer>
+</body>
+</html>
